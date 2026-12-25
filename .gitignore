@@ -1,6 +1,8 @@
 /.gigacode
 /.gigaide
 /.idea
+target/
+*.iml
 JavaBasics.iml
 
 ### IntelliJ IDEA ###

@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        ReverseLetter reverseLetter = new ReverseLetter();
+        reverseLetter.reverseLetter("J@va the be$t!123");
     }
 }
